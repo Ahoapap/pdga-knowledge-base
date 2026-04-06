@@ -1,0 +1,7 @@
+PyPDF2>=3.0
+requests>=2.28
+
+# Optional: OCR for scanned PDFs
+# pytesseract>=0.3
+# pdf2image>=1.16
+# Also requires: brew install tesseract (macOS) or apt install tesseract-ocr (Linux)

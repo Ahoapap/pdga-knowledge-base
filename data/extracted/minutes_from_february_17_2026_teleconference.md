@@ -1,0 +1,34 @@
+---
+source: https://www.pdga.com/bod-minutes-2026
+category: bod-minutes
+committee: Board of Directors
+date: "February 17, 2026"
+date_iso: "2026-02-17"
+extraction_method: pypdf2
+extracted: "2026-04-05"
+original_file: "minutes_from_february_17_2026_teleconference.txt"
+year: 2026
+---
+
+# PDGA BOD Minutes - minutes_from_february_17_2026_teleconference.txt
+
+Board of Directors Monthly Meeting Minutes Professional Disc Golf Association (PDGA) February 17, 2026 Proceedings: Meeting called to order at 4:01 PM ET by Board President, Nate Heinold  Present: Nate Heinold (P), Geoff Hungerford (VP), Terhi Kyto, Wilbur Wallis, Matthew Rothstein, Charlie Mead, and Theo Pozzy  Absent: Dan “Stork” Roddick  Quorum present? Yes  Others Present: Doug Bjerkaas and Sarah Henry (PDGA Senior Project Manager)  Old Business:  Meeting Minutes Motion (CM/GH): Approve the January 20, 2026, meeting minutes.  Yes: NH, TK, WW, GH, CM, TP, MR Motion passes 7-0-0-0  Note: Additional language was added to the documented last motion indicating that it was a change to the PDGA bylaws.  ---------------Begin Special Presentation---------------  Sarah Henry (Senior Project Manager) gave a brief overview regarding the logistics of the Public Comment session that is scheduled as part of the Board Spring Summit in Brooksville, Florida on Monday, March 2nd. The discussion topic included format of the event, details on the promotion of the event, and follow-up strategies.  Sarah Henry left the meeting after her presentation and ensuing discussion.  ---------------End Special Presentation---------------  ---------------Begin New Proposal review---------------  Matt Rothstein raised a concern about providing more details in the Board Minutes that are published to the website following each meeting. Matt had distributed a proposal via email to the board earlier in the month for review. The board discussed the pros and cons of the proposal. It was agreed that two sets of minutes would be produced to be reviewed by a non-profit attorney and consultant to provide both legal and industry-standard feedback. One set would follow our current practice, while the other would implement Matt’s proposed
+
+
+---
+
+
+
+ 2
+suggestions. Matt Rothstein and Doug Bjerkaas will work on this project in the next month and report back to the board. No motion resulted from this initial discussion of the proposal.  ---------------End New Proposal review---------------  ---------------Begin PDGA Staff Reports---------------  Doug Bjerkaas presented the February 2025 Office Report to the board.  New formatted Office Report reviewed. The new Office Report includes three sections. 1. Executive Summaries from PDGA leadership (overview) 2. The new Monthly Review deck that staff is now using to measure and review performance in several categories. 3. Additional Details which include references to more specific details that the Monthly Review deck may not specifically reference.  Doug specifically discussed early membership trends which are trending to projections, with the expectation of a more robust presentation from Kirsten Rider (new Senior Director of Membership and Outreach) at the upcoming Spring Summit.  Moving forward the Office Report will not be included within the published minutes, rather published alongside the minutes as a separate document.  ---------------End PDGA Staff Reports---------------  ---------------Begin Committee Updates---------------  Committee Liaison Update - Senior Committee Board Liaison Geoff Hungerford had nothing new to report, as the committee meets quarterly.  Committee Liaison Update - Women’s Committee Board Liaison Terhi Kyto reported that the Women’s Committee discussed WGE logo decisions/concerns and player pack items, a proposal for limiting ranking fluctuation issues when women experience pregnancy and other similar life events, and heard an update from the Latin America Women’s Committee.  Committee Liaison Update – Youth & Education Board Liaison Theo Pozzy reported that the Youth & Ed committee (which is very operational) remains busy processing Scholastic Grant applications. Atypical of most cases, a few applications were declined during the last meeting.  Committee Liaison Update - Diversity & Outreach Board Liaison Matt Rothstein reported that the committee continues to rewrite the language describing their grant process. Several ideas were discussed that could improve the quality of the grant requests that
+
+
+---
+
+
+
+ 3
+are coming in. The committee was pleased to hear that Matt is sharing meeting updates with the Global Board.  Committee Liaison Update - RRAC Board Liaison Wilbur Wallis reported that the committee met for three hours last week to workshop eleven different potential rules changes that are in process along with five new ideas that have been presented to the committee.  Committee Liaison Update - Medical Committee Board Liaison Charlie Mead shared that the committee is working on a document for TDs that would provide guidance on what sa TD should consider providing during events to best keep participants safe and healthy. The end product would have guidelines that may vary depending on the tier of the event. A proposal will be presented at the Spring Summit in Florida in a few weeks. Doug indicated that the committee needs additional members. Charlie shared that the goal is to not have a committee made up of only USA-based members in an effort to be more global. He also indicated they need a diversity in the types of medical practitioners that serve on the board.  Committee Liaison Update - Discipline Committee Board Liaison Nate Heinold reported that the PDGA issued its first permanent ban of a member.  ---------------End Committee Updates---------------  ---------------Begin New Business---------------  European Major Update Doug updated the Board on the progress made with the Estonian LOC to increase the emphasis on promotion of the “European Open” as opposed to the “European Disc Golf Festival”. A few things have been adjusted since the last meeting. Doug is meeting with the LOC on a regular basis and will monitor the adjustments to their branding. He will communicate himself, the importance of promoting the European Open brand effectively and as quickly as possible. He indicated that progress will be made by the Spring Summit.  The board communicated how important it is to keep the European Open brand front and center.  The Estonia LOC has confirmed that the 2029 PDGA Professional Disc Golf World Championships will not be affiliated with the European Disc Golf Festival, rather a stand-alone event.  Strategic Plan / Business Plan Doug asked the board to review both the 2026 Strategic Plan addendum and the 2026 Business Plan prior to the Spring Summit.  ---------------End New Business---------------  MOTION (NH/WW): Adjourn the February 17, 2026, Board Meeting (5:41PM).  Yes: NH, MR, TP, WW, GH, CM, TK Motion passes 7-0-0-0
+
+
+---

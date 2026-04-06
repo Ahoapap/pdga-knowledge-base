@@ -1,0 +1,15 @@
+.env
+data/inputs/
+*.pyc
+__pycache__/
+.DS_Store
+
+# Vector data (too large for git — download via setup.sh from GitHub Releases)
+graph/vdb_*.json
+
+# LLM cache (not needed for queries)
+graph/kv_store_llm_response_cache.json
+graph/kv_store_doc_status.json
+
+# Downloaded PDFs (reproducible via crawler)
+data/extracted/**/*.pdf
